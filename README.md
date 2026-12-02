@@ -2,6 +2,13 @@
 
 BowlBuddy is a JavaFX desktop app for managing pet profiles, browsing feeding recipes, logging meals, and tracking each pet's calories on a feeding calendar. Team ByteMe built it for CS 3443 – Application Programming at UTSA.
 
+# contributors
+Brian Caloca
+Kasra Emamjomeh
+Alia R Scroggins
+Durga Jhansi Yerukala
+
+
 ## Current Features
 
 - Create an account, sign in, and log out. New passwords are stored as hashes.
